@@ -18,11 +18,11 @@ export default function DialogueBox({
     const timer = setInterval(() => {
       setVisible((prev) => !prev);
     }, 1000);
-    return () => { clearInterval(timer) };
+    return () => { clearInterval(timer)};
   }, [isHover]);
 
   return (
-    <div className="group absolute bottom-0 w-full h-70 bg-black/60 pt-10 pl-100 text-white cursor-pointer"
+    <div className="group absolute bottom-0 w-full h-70 bg-black/60 pt-10 pl-100 text-white cursor-pointer z-5"
       onMouseEnter={() => setIsHover(true)}
       onMouseLeave={() => setIsHover(false)}>
       <h2 className="text-3xl font-bold">{speaker}</h2>

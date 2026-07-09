@@ -10,7 +10,7 @@ export default function SelectButton({
       {choices.map((choice) => (
         <button
           key={choice}
-          className="w-160 h-30 rounded-lg bg-white/80 p-3 hover:bg-pink-200 text-blue-500 text-3xl font-semibold transition duration-200 hover:scale-105 cursor-pointer"
+          className="w-160 h-25 rounded-lg bg-white/70 p-3 hover:bg-pink-200 text-blue-500 text-3xl font-semibold transition duration-200 hover:scale-105 cursor-pointer backdrop-blur-[2px]"
         >
           {choice}
         </button>

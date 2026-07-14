@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ブラウザゲーム開発中
 
-## Getting Started
+## UI
 
-First, run the development server:
+- [x] 背景
+- [x] ダイアログ
+- [x] 選択肢
+- [x] キャラクター立ち絵
+- [ ] UIデザイン調整
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## システム
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- [ ] シナリオデータ作成
+- [ ] シーン切り替え
+- [ ] 選択肢による分岐
+- [ ] キャラクター切り替え
+- [ ] BGM
+- [ ] 効果音
+- [ ] セーブ・ロード
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 演出
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [ ] フェードイン・フェードアウト
+- [ ] キャラクター移動
+- [ ] 文字送り
+- [ ] 次へ矢印アニメーション
 
-## Learn More
+## あとで考える
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] タイトル画面
+- [ ] コンフィグ
+- [ ] CGモード
+- [ ] 回想モード

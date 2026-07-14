@@ -1,11 +1,15 @@
 import Image from "next/image";
 
-export default function BackGround() {
+interface BackgroundProps{
+  background:string;
+}
+
+export default function Background({background}:BackgroundProps) {
   return (
     <div className="relative w-full h-screen -z-10">
       <Image
-        src="/bg/class.png"
-        alt="教室"
+        src={`/bg/${background}.png`}
+        alt="background"
         fill
         className="object-cover"
       />

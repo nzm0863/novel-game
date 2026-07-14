@@ -1,10 +1,14 @@
 import Image from "next/image";
 
-export default function Character() {
+interface CharacterProps{
+  character:string;
+}
+
+export default function Character({character}:CharacterProps) {
   return (
     <div className="absolute top-10 left-150 z-1">
       <Image
-        src="/characters/heroine.png"
+        src={`/character/${character}.png`}
         alt="heroine"
         width={500}
         height={500}
